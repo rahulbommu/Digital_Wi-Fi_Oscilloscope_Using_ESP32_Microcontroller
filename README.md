@@ -184,9 +184,7 @@ Open the web interface or Python visualization window to monitor signals.
 ## 👨‍💻 Contributors
 
 - Rahul Krishna
-- Avinash Nair
-- Swaminath C
-- Anek Sreedhar
+
 
 ---
 
